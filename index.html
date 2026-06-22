@@ -1,165 +1,433 @@
 <!DOCTYPE html>
-<html lang="en" prefix="og: http://ogp.me/ns#">
-	<head>
-		<link href="http://gmpg.org/xfn/11" rel="profile">
-		<meta http-equiv="X-UA-Compatible" content="IE=edge">
-		<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanda Cercas Curry</title>
+<meta name="description" content="Amanda Cercas Curry — incoming Lecturer in AI, Department of Social Statistics, University of Manchester.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #201d28;
+  --muted: #5c5668;
+  --accent: #cfe61c;
+  --accent-ink: #201d28;
+  --lavender: #c9bdea;
+  --lavender-soft: #ece7f7;
+  --bg: #f8f4ea;
+  --card: #ffffff;
+  --border: #e6dfd0;
+  --max-width: 960px;
+  --display: "Space Grotesk", "DM Sans", Arial, sans-serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
 
-		<!-- Metadata -->
-			<meta name="description" content="Amanda is a Postdoc at MilaNLP and podcast host" />
-			<meta property="og:description" content="Amanda is a Postdoc at MilaNLP and podcast host" />
-			<meta property="og:title" content="Amanda Cercas Curry" />
-			<meta property="og:type" content="website" />
-			<meta property="og:url" content="" />
-		<meta property="og:image" content="/theme/images/" />
+* { box-sizing: border-box; }
 
-		<!-- Enable responsiveness on mobile devices-->
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+html { scroll-behavior: smooth; }
 
-		<title>Amanda Cercas Curry</title>
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+}
 
-		<!-- CSS -->
-		<link href="//fonts.googleapis.com/" rel="dns-prefetch">
-		<link href="//fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic|Abril+Fatface|PT+Sans:400,400italic,700&amp;subset=latin,latin-ext" rel="stylesheet">
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+a:hover { color: #4a4458; }
 
-		<link rel="stylesheet" href="/theme/css/poole.css" />
-		<link rel="stylesheet" href="/theme/css/hyde.css" />
-		<link rel="stylesheet" href="/theme/css/syntax.css" />
-			<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.1.7/css/fork-awesome.min.css" crossorigin="anonymous">
-			<link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
 
-		<!-- Feeds -->
+/* Header / nav */
+header.site-header {
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--border);
+}
 
-		<!-- Analytics -->
-	</head>
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-	<body class="theme-base-0d">
-<div class="sidebar">
-	<div class="container sidebar-sticky">
-		<div class="sidebar-about">
+.site-name {
+  font-family: var(--display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.site-name:hover { text-decoration: none; color: var(--ink); }
 
-			<h1>
-				<a href="/">
-					Amanda Cercas Curry
-				</a>
-			</h1>
-			<p class="lead"></p>
-			<p class="lead">Amanda is a Postdoc at MilaNLP and podcast host </p>
-			<p></p>
-		</div>
-		<nav class="sidebar-social">
-					<a class="sidebar-social-item" href="https://twitter.com/curriedamanda" target="_blank">
-						<i class="fa fa-twitter"></i>
-					</a>
-					<a class="sidebar-social-item" href="https://www.linkedin.com/in/amanda-cercas-curry/" target="_blank">
-						<i class="fa fa-linkedin"></i>
-					</a>
-					<a class="sidebar-social-item" href="https://scholar.google.com/citations?user=wJ3c5wMAAAAJ&hl=en" target="_blank">
-						<i class="ai ai-google-scholar"></i>
-					</a>
-					<a class="sidebar-social-item" href="https://open.spotify.com/show/6l66Xj18SDgI1V0ulfU4fU" target="_blank">
-						<i class="fa fa-spotify"></i>
-					</a>
+nav.site-nav {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
 
-		</nav>
-			<p class="sidebar-footer">amanda dot cercas at unibocconi dot it</p>
-	</div>
-</div>		<div class="content container">
-<div class="posts">
-	<div class="post">
-		<div class="container"
-			style="display: grid; align-items: center; grid-template-columns: 2fr 1.5fr; column-gap: 15px;">
-			<div>
-				<h1 class="post-title" style="margin-top: 5em;">
-					Hello!
-				</h1>
-				<p style="text-align: justify"> I am a researcher in CENTAI, where I am working applied NLP, fairness and evaluation. 
-					My research interests lie at the intersection of Natural Language Processing (NLP), Human-Computer Interaction (HCI) and Feminismm with the aim of building more just NLP systems. 
-					I am particularly interested in ethics, with a strong influence from Feminism.
-					In my work, I draw from diverse fields in the humanities – such as philosophy, sociolinguistics, and psychology – and approach them using empirical methods from NLP and HCI. 
-					Previously I was a postdoctoral researcher at MilaNLP in Bocconi University. I completed my PhD at Heriot-Watt University in Edinburgh, supervised by Prof Verena Rieser.
-					I also co-host a podcast where we discuss all things tech ethics, called Let's Chat Ethics.
-				</p>
-				<p> Below you can find some of my past and ongoing projects: </p>
-			</div>
+nav.site-nav a {
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
 
-			<div class="image">
-				<img src="theme/images/profile_photo.jpg" style="width: 90%; float: left; padding-left: 10px;">
-			</div>
+nav.site-nav a.active,
+nav.site-nav a:hover {
+  border-bottom-color: var(--accent);
+}
 
-		</div>
+/* Hero */
+.hero {
+  padding: 64px 0 48px;
+  position: relative;
+}
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 44px;
+  align-items: center;
+  position: relative;
+}
 
+.hero h1 {
+  font-family: var(--display);
+  font-size: 2.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  margin: 0 0 14px;
+  line-height: 1.15;
+}
 
-		<div>
+.hero .role {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  padding: 12px 20px;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
 
-		</div>
+.hero .affil {
+  color: var(--muted);
+  font-size: 0.96rem;
+  margin-bottom: 18px;
+}
 
-	</div>
+.hero-photo {
+  position: relative;
+}
 
+.hero-photo::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: var(--lavender);
+  border-radius: 50%;
+  top: -8%;
+  right: -8%;
+  z-index: 0;
+}
 
-</div>
+.hero img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
 
-<div class="post">
-	<h1 class="post-title">
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
 
-	</h1>
-</div>
-<div class="posts">
-	<div class="post">
-		<h1 class="post-title" href="/impoverished-language-technology-social-class-in-nlp.html">
-			<a href="/impoverished-language-technology-social-class-in-nlp.html">Impoverished Language Technology: Social Class in NLP</a>
-		</h1>
-		<span class="post-date">Sun 03 December 2023</span>
-		<p>
-			<p>Since the foundational work of William Labov on the social stratification of language, linguistics has made concentrated efforts to explore the links between socio-demographic characteristics and language production and perception.
-But while there is strong evidence for socio-demographic characteristics in language, they are infrequently used in Natural Language Processing (NLP …</p>
-		</p>
-		<a class="read-more" href="impoverished-language-technology-social-class-in-nlp.html">Continue reading »</a>
-	</div>
-	<div class="post">
-		<h1 class="post-title" href="/thinking-about-harms-offensiveness-and-hate-speech.html">
-			<a href="/thinking-about-harms-offensiveness-and-hate-speech.html">Thinking About Harms, Offensiveness and Hate Speech</a>
-		</h1>
-		<span class="post-date">Sun 03 December 2023</span>
-		<p>
-			<p>Natural language processing research has begun to embrace the notion of annotator subjec-
-tivity, motivated by variations in labelling. This approach understands each annotator’s view as valid, which can be highly suitable for tasks that embed subjectivity, e.g., sentiment analysis. However, this construction may be inappropriate for tasks …</p>
-		</p>
-		<a class="read-more" href="thinking-about-harms-offensiveness-and-hate-speech.html">Continue reading »</a>
-	</div>
-	<div class="post">
-		<h1 class="post-title" href="/penelope-emotions-in-nlp.html">
-			<a href="/penelope-emotions-in-nlp.html">Penelope: Emotions in NLP</a>
-		</h1>
-		<span class="post-date">Thu 01 June 2023</span>
-		<p>
-			<p>In this multidisciplinary project we bring together philosophy, psychology and NLP to explore emotion analysis and related tasks in NLP. So far, we conducted a survey of the field in recent years, focusing in particular in the types of frameworks used in NLP research. 
-We also showed that Large Language …</p>
-		</p>
-		<a class="read-more" href="penelope-emotions-in-nlp.html">Continue reading »</a>
-	</div>
-</div>
-<!-- 
-<div class="pagination">
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: var(--ink);
+  border-radius: 50%;
+  color: var(--bg);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.socials a:hover {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
 
-	<span class="pagination-item older">Newer</span>
+/* Sections */
+section {
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+}
 
-	<span class="pagination-item newer"><a
-			href="/index2.html">Older</a></span>
-</div>
--->
+section h2 {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
 
-<div class="posts">
-	<div class="post">
-		<h2> Other bits and bobs: </h2>
-		<p>I also co-host a weekly podcast called <a href="https://open.spotify.com/show/6l66Xj18SDgI1V0ulfU4fU"> Let's Chat Ethics </a> alongside my friend Oriana. The podcast covers all things tech and ethics, featuring diverse guests from every corner of the sector.  </p>
-		<p>For up-to-date news about my work and upcoming talks and events, you can keep up to date with me on <a href="https://twitter.com/curriedamanda">X </a> (formerly known as Twitter). </p>
-	</div>
-</div>
+.lede {
+  color: var(--muted);
+  max-width: 680px;
+  margin-bottom: 28px;
+}
 
-<p style="font-size: x-small;">Website theme adapted from <a href="https://github.com/jvanz/pelican-hyde"> Hyde.</a></p>
+/* Cards (projects/news) */
+.card-grid {
+  display: grid;
+  gap: 20px;
+}
 
-		</div>
-	</body>
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--lavender);
+  border-radius: 10px;
+  padding: 22px 24px;
+}
+
+.card h3 {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.card .date {
+  font-size: 0.76rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+  display: inline-block;
+  background: var(--lavender-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.card p {
+  margin: 10px 0 0;
+  color: var(--ink);
+}
+
+/* Publications */
+.pub-year {
+  display: inline-block;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent-ink);
+  background: var(--accent);
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin: 30px 0 12px;
+}
+.pub-year:first-of-type { margin-top: 0; }
+
+ul.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul.pub-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+ul.pub-list li:last-child { border-bottom: none; }
+
+.pub-title {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.pub-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: none;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+.btn:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+/* Teaching */
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.course-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.course-list li:last-child { border-bottom: none; }
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 0 56px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .hero-photo {
+    width: 160px;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  nav.site-nav {
+    gap: 14px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="site-name" href="index.html">Amanda Cercas Curry</a>
+    <nav class="site-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html">Projects &amp; News</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="AmandaCercasCurryCV.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero" style="border-top:none;">
+    <div class="hero-grid">
+      <div>
+        <h1>Amanda Cercas Curry</h1>
+        <p class="role">Incoming Lecturer in AI, Department of Social Statistics, University of Manchester</p>
+        <p class="affil">Faculty of Humanities · Member, AI &amp; Security cluster, Centre for Digital Trust and Society</p>
+        <p>
+          My research sits at the intersection of Natural Language Processing (NLP), Human-Computer Interaction (HCI) and feminist theory,
+          with the aim of building more just language technologies. I draw on philosophy, sociolinguistics and psychology, and study them
+          empirically using methods from NLP and HCI — with a particular focus on social class, gender, emotion and hate speech.
+        </p>
+        <p>
+          I completed my PhD at Heriot-Watt University in Edinburgh, supervised by Prof. Verena Rieser, and was most recently a
+          researcher at the CENTAI Institute and a postdoctoral researcher at MilaNLP, Bocconi University. I also co-host a podcast
+          on tech ethics, <a href="https://open.spotify.com/show/6l66Xj18SDgI1V0ulfU4fU" target="_blank" rel="noopener">Let's Chat Ethics</a>.
+        </p>
+        <div class="socials">
+          <a href="https://twitter.com/curriedamanda" target="_blank" rel="noopener" title="X / Twitter">X</a>
+          <a href="https://www.linkedin.com/in/amanda-cercas-curry/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+          <a href="https://scholar.google.com/citations?user=wJ3c5wMAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar">GS</a>
+          <a href="https://open.spotify.com/show/6l66Xj18SDgI1V0ulfU4fU" target="_blank" rel="noopener" title="Podcast">Sp</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="images/profile.jpg" alt="Photo of Amanda Cercas Curry">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Recent highlights</h2>
+    <p class="lede">A few of the projects I've been working on. See the <a href="projects.html">full list</a> or <a href="publications.html">publications</a> for more.</p>
+    <div class="card-grid">
+      <div class="card">
+        <span class="date">2024–ongoing</span>
+        <h3><a href="projects.html#social-class">Social class in NLP</a></h3>
+        <p>Showing empirically that NLP systems disadvantage less-privileged socioeconomic groups, and arguing for socioeconomic status to be treated as seriously as age and gender in language technology.</p>
+      </div>
+      <div class="card">
+        <span class="date">2023–ongoing</span>
+        <h3><a href="projects.html#penelope">Penelope: Emotions in NLP</a></h3>
+        <p>A multidisciplinary project bringing together philosophy, psychology and NLP to study emotion analysis — including how large language models reflect gendered emotion stereotypes.</p>
+      </div>
+      <div class="card">
+        <span class="date">2023</span>
+        <h3><a href="projects.html#hate-speech">Hate, offence and subjectivity</a></h3>
+        <p>Arguing that conflating hate and offence can invalidate findings on hate speech, and calling for future work to be grounded in theory.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Get in touch</h2>
+    <p>For research enquiries, prospective students, or talks: <a href="mailto:amanda.cercascurry@manchester.ac.uk">amanda.cercascurry@manchester.ac.uk</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    &copy; 2026 Amanda Cercas Curry.
+  </div>
+</footer>
+
+</body>
 </html>
